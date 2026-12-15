@@ -24,6 +24,7 @@ rel="noopener noreferrer">
                         <img className='border rounded-full py-1 w-9 bg-white px-2' src="github.png" alt="GitHub" />
                         <span className='font-bold'>GitHub</span>
                     </button>
+                     </a>
                 </div>
 
             </div>
