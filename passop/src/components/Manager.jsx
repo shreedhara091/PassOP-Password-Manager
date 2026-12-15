@@ -160,7 +160,7 @@ const Manager = () => {
                                     </td>
                                     <td className=' py-2 border border-white text-center '>
                                         <div className='flex justify-center '>
-                                            <span>{item.password}
+                                            <span>{"*".repeat(item.password.length)}
                                             </span>
 
                                             <div className='cursor-pointer' onClick={() => { copyText(item.password) }}>
