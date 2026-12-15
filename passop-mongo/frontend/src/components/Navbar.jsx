@@ -17,14 +17,14 @@ const Navbar = () => {
                         <a className='hover:font-bold w-12 m-4' href="/contact">Contact</a>
                     </li>
                 </ul> */}
-                <div>
-                     <a href="https://github.com/shreedhara091/PassOP-Password-Manager" target="_blank"
+                 <div>
+                    <a href="https://github.com/shreedhara091/PassOP-Password-Manager"target="_blank"
 rel="noopener noreferrer">
-                    <button className='bg-green-800 rounded-full flex items-center gap-1 p-2 h-10 text-xs ring ring-white'>
-                        <img className='border rounded-full py-1 w-9 bg-white px-2' src="github.png" alt="GitHub" />
-                        <span className='font-bold'>GitHub</span>
-                    </button>
-                     </a>
+                        <button className='bg-green-800 rounded-full cursor-pointer flex items-center gap-1 p-2 h-10 text-xs ring ring-white'>
+                            <img className='border rounded-full py-1 w-9 bg-white px-2' src="github.png" alt="GitHub" />
+                            <span className='font-bold'>GitHub</span>
+                        </button>
+                    </a>
                 </div>
 
             </div>
