@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+@utility myContainer {
+    @apply container px-40 py-10 mx-auto;
+}
