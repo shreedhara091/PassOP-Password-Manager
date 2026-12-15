@@ -1,87 +1,141 @@
 # PassOP – Password Manager
 
-PassOP is a simple password manager project built using React and Node.js. It provides an easy way to store, manage, edit and delete website credentials.
+A simple password manager built using **React, Vite, Node.js, Express, and MongoDB**. PassOP allows users to store, view, edit, and delete website credentials through a clean and user-friendly interface.
 
 This project contains two versions: one using browser LocalStorage and another using MongoDB as the database.
 
-## Versions
+## 🚀 Live Demos
 
-### 1. PassOP – LocalStorage Version
-A frontend-based password manager that stores credentials in the browser's LocalStorage.
+| Version | Live Link |
+|---|---|
+| LocalStorage Version | https://pass-op-password-manager-five.vercel.app/ |
+| MongoDB Version | https://pass-op-password-manager-1vsm.vercel.app/ |
 
-**Features:**
-- Add new passwords
-- Edit existing passwords
-- Delete passwords
-- Copy usernames and passwords
-- Show and hide passwords
-- Store data using LocalStorage
+## ✨ Features
 
-**Technologies Used:**
-- React.js
+- Add website credentials.
+- View saved passwords.
+- Show and hide passwords.
+- Copy usernames and passwords.
+- Edit existing credentials.
+- Delete saved credentials.
+- Responsive user interface.
+
+## 📌 Project Versions
+
+### 1. LocalStorage Version
+
+- Built using React and Vite.
+- Stores password entries in browser LocalStorage.
+- Data remains available in the same browser after refreshing the page.
+- Does not require a backend or database server.
+
+### 2. MongoDB Version
+
+- Built using React, Node.js, Express, and MongoDB.
+- Uses a REST API to communicate between frontend and backend.
+- Stores password entries in MongoDB Atlas.
+- Supports adding, viewing, editing, and deleting credentials.
+- Data persists in the cloud database.
+
+## 🛠️ Technologies Used
+
+**Frontend**
+- React
 - Vite
 - Tailwind CSS
 - JavaScript
-- LocalStorage
 
-### 2. PassOP – MongoDB Version
-A full-stack version that uses a Node.js backend and MongoDB database to manage password records.
-
-**Features:**
-- Add new passwords
-- Edit existing passwords
-- Delete passwords
-- Retrieve password records from MongoDB
-- Connect frontend with backend APIs
-
-**Technologies Used:**
-- React.js
-- Vite
-- Tailwind CSS
+**Backend (MongoDB Version)**
 - Node.js
 - Express.js
 - MongoDB
+- MongoDB Node.js Driver
 
-## Project Structure
+**Deployment**
+- Vercel – Frontend hosting
+- Render – Backend hosting
+- MongoDB Atlas – Cloud database
+
+## 📂 Project Structure
 
 ```text
 PassOP-Password-Manager/
 │
 ├── passop/
-│   └── LocalStorage Version
+│   ├── public/
+│   ├── src/
+│   ├── package.json
+│   └── vite.config.js
 │
 ├── passop-mongo/
 │   ├── frontend/
+│   │   ├── public/
+│   │   ├── src/
+│   │   ├── package.json
+│   │   └── vite.config.js
+│   │
 │   └── backend/
+│       ├── server.js
+│       ├── package.json
+│       └── .env.example
 │
-├── README.md
-└── .gitignore
+├── .gitignore
+└── README.md
 ```
 
-## Getting Started
+## 💻 Run Locally
 
-Each version has its own dependencies. Navigate to the respective project folder and install them using:
+### LocalStorage Version
 
 ```bash
+cd passop
 npm install
-```
-
-Run the frontend development server using:
-
-```bash
 npm run dev
 ```
 
-For the MongoDB version, configure the backend environment variables before starting the server.
+### MongoDB Version – Frontend
 
-## Purpose
+```bash
+cd passop-mongo/frontend
+npm install
+npm run dev
+```
 
-This project was developed as part of my web development learning journey to gain practical experience with React, Node.js, Express.js, browser storage and MongoDB.
+### MongoDB Version – Backend
 
-## Note
+```bash
+cd passop-mongo/backend
+npm install
+npm run dev
+```
 
-This is a learning and demonstration project. It is not designed to securely store real or sensitive passwords.
+Configure the backend environment variables in a `.env` file:
 
-## Author
+```env
+MONGO_URI=your_mongodb_connection_string
+DB_NAME=passop
+PORT=3000
+```
 
-Shreedhara MG
+Configure the frontend `.env` file:
+
+```env
+VITE_API_URL=http://localhost:3000
+```
+
+For deployment, set `VITE_API_URL` to your deployed backend URL in Vercel.
+
+## ⚠️ Security Note
+
+This project is developed for learning and demonstration purposes. Passwords are currently stored without encryption. Do not use this application to store real or sensitive passwords.
+
+## 👨‍💻 Author
+
+**Shreedhara M G**
+
+GitHub: https://github.com/shreedhara091
+
+---
+
+⭐ If you find this project interesting, consider giving the repository a star!
