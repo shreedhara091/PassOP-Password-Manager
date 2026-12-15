@@ -4,6 +4,10 @@ A simple password manager built using **React, Vite, Node.js, Express, and Mongo
 
 This project contains two versions: one using browser LocalStorage and another using MongoDB as the database.
 
+## Preview
+
+![PassOP Password Manager](screenshots/passop-preview.png)
+
 ## 🚀 Live Demos
 
 | Version | Live Link |
