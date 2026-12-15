@@ -17,7 +17,7 @@ const Navbar = () => {
                         <a className='hover:font-bold w-12 m-4' href="/contact">Contact</a>
                     </li>
                 </ul> */}
-                <div
+                <div>
                     <a href="https://github.com/shreedhara091/PassOP-Password-Manager"target="_blank"
 rel="noopener noreferrer">
 
