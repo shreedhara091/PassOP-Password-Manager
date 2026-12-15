@@ -167,8 +167,9 @@ const Manager = () => {
                         <img src="/add.webp" alt="" width={40} />
                         Save</button>
                 </div>
+                 <h2 className='text-2xl text-left py-2  font-bold'>Your Passwords</h2>
                 <div className="password w-full overflow-x-auto">
-                    <h2 className='text-2xl text-left py-2  font-bold'>Your Passwords</h2>
+                   
                     {passwordArray.length === 0 && <div>No Password to show</div>}
                     {passwordArray.length != 0 && <table className="table-auto w-full min-w-[550px] rounded-md overflow-hidden mb-10">
                         <thead className='bg-green-800 text-white'>
