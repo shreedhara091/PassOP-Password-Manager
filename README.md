@@ -1,4 +1,4 @@
-# PassOP – Password Manager
+# 🔑PassOP – Password Manager
 
 A simple password manager built using **React, Vite, Node.js, Express, and MongoDB**. PassOP allows users to store, view, edit, and delete website credentials through a clean and user-friendly interface.
 
